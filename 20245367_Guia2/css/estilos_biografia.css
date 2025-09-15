@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin:0;
+    padding:0;
+}
+body{
+    background-color: #474A48;
+    font-family: "Arimo", sans-serif;
+    font-weight: bold;
+    color: white;
+}
+header{
+    background-color: #2C302E;
+    padding: 10vh;
+}
+header h1{
+    text-align: center;
+
+}
+header nav ul{
+  display: flex;
+  list-style: none;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin: 10px;
+  gap: 10px;
+}
+header nav ul a{
+    background-color: #537A5A;
+    border-right: 1px solid;
+    color: white;
+    font-size: 0.6rem;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 80%;
+}
+nav a:hover{
+    background-color: #B2DFDB;
+}
+
+body img{
+    max-width: 200px;
+    max-height: 200px;
+}
+body h2{
+    color: #537A5A;     
+    margin: 10px;
+    text-align: center;
+}
+body h2:first-letter{
+    color: #9AE19D;
+}
+body section p::first-line{
+    font-weight: bolder;
+    color: #B2DFDB;
+}
+#Estudios ul{
+    display: flex;
+    list-style: none;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  margin: 10px;
+  gap: 10px;
+}
+#Estudios ul li {
+    margin: 20px;
+    padding: 10px;
+    background-color: #B2DFDB;
+    text-align: center;
+    border-radius: 10px;
+}
+#Estudios ul :hover{
+   background-color: #537A5A;
+}
+#Estudios ul li h3{
+    text-align: center;
+    color: #2C302E;
+}
+#Estudios ul li h3{
+    text-align: center;
+}
+#Estudios ul li img{
+    align-content: center;
+}
+#Resumen{
+    text-align: center;
+    background-color: #2C302E;
+    margin: 40px;
+    border-radius: 10px;
+}
+.tabla{
+    margin: 20px auto;
+    border: 2px solid #9AE19D;
+}
+.tabla *{
+    border: 2px solid #9AE19D;
+    padding: 10px;
+    background-color: #537A5A;
+}
+#Posiciones nav{
+    display: flex;
+    align-content: center;
+    text-align: center;
+}
+#Posiciones nav span{
+    background-color: #2C302E;
+    margin: 20px;
+    width: 300px;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+}
+#Posiciones nav span:hover{
+    background-color: #537A5A;
+    color:#9AE19D;
+}
+footer{
+    background-color: blACK;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
